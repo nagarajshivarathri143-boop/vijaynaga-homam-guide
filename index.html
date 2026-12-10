@@ -203,6 +203,49 @@ footer .small{font-size:13px;color:#e8d7c2}
   .guide-section{box-shadow:none;break-inside:avoid}
   .langnav{display:none}
 }
+
+/* Product showcase and WhatsApp ordering */
+.product-showcase{
+  margin:24px 0;
+  padding:clamp(18px,3.5vw,28px);
+  background:linear-gradient(145deg,#fffdf7,#fff4dc);
+  border:1px solid #e6d2a9;
+  border-radius:22px;
+  box-shadow:var(--shadow);
+}
+.product-showcase h2{margin:0 0 6px;text-align:center;color:var(--maroon)}
+.product-showcase .section-lead{text-align:center;color:var(--muted);margin:0 auto 18px;max-width:650px}
+.product-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.product-tile{
+  min-height:150px;padding:18px 12px;border:1px dashed #c99b43;border-radius:15px;
+  background:#fffaf0;text-align:center;display:flex;flex-direction:column;
+  align-items:center;justify-content:center
+}
+.product-symbol{font-size:34px;line-height:1.3}
+.product-tile strong{color:var(--maroon);margin-top:8px}
+.product-tile span{font-size:13px;color:var(--muted)}
+.order-area{text-align:center;margin-top:20px}
+.whatsapp-order{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  padding:13px 24px;border-radius:999px;background:#168b50;color:#fff;
+  text-decoration:none;font-weight:800;box-shadow:0 7px 18px rgba(22,139,80,.22);
+  transition:transform .2s,box-shadow .2s
+}
+.whatsapp-order:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(22,139,80,.28)}
+.order-note{font-size:13px;color:var(--muted);margin:10px 0 0}
+.floating-whatsapp{
+  position:fixed;right:16px;bottom:16px;z-index:50;
+  width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  background:#168b50;color:#fff;text-decoration:none;font-size:27px;
+  box-shadow:0 5px 18px rgba(0,0,0,.25);border:2px solid #fff
+}
+@media(max-width:600px){
+  .product-grid{grid-template-columns:1fr}
+  .product-tile{min-height:115px}
+  .floating-whatsapp{right:12px;bottom:12px;width:54px;height:54px}
+}
+@media print{.floating-whatsapp,.order-area{display:none}}
+
 </style>
 </head>
 <body>
@@ -232,6 +275,36 @@ footer .small{font-size:13px;color:#e8d7c2}
     </iframe>
   </div>
   <p class="video-note">వీడియో ప్లే చేయడానికి మధ్యలో ఉన్న Play గుర్తును నొక్కండి.</p>
+</section>
+
+
+<section class="product-showcase" id="our-products">
+  <p class="eyebrow" style="display:block;text-align:center">OUR PRODUCT</p>
+  <h2>విజయ్ నాగ – నవగ్రహ హోమ సమిధలు</h2>
+  <p class="section-lead">పూజా వినియోగానికి రూపొందించిన విజయ్ నాగ నవగ్రహ హోమ సమిధల వివరాలు తెలుసుకోవడానికి WhatsApp ద్వారా సంప్రదించండి.</p>
+  <div class="product-grid">
+    <div class="product-tile">
+      <div class="product-symbol" aria-hidden="true">🔥</div>
+      <strong>నవగ్రహ సమిధలు</strong>
+      <span>Navagraha Samidhalu</span>
+    </div>
+    <div class="product-tile">
+      <div class="product-symbol" aria-hidden="true">🌿</div>
+      <strong>సహజ సమిధలు</strong>
+      <span>Traditional Homam Use</span>
+    </div>
+    <div class="product-tile">
+      <div class="product-symbol" aria-hidden="true">📦</div>
+      <strong>ప్యాక్ చేసిన ఉత్పత్తి</strong>
+      <span>Product &amp; order enquiries</span>
+    </div>
+  </div>
+  <div class="order-area">
+    <a class="whatsapp-order" href="https://wa.me/919398895732?text=Namaskaram%2C%20VIJAYNAGA%20Navagraha%20Homam%20Samidhalu%20gurించి%20vivaralu%20teliyజేయండి." target="_blank" rel="noopener">
+      <span aria-hidden="true">☘</span> WhatsApp ద్వారా ఆర్డర్ చేయండి
+    </a>
+    <p class="order-note">ధరలు, లభ్యత మరియు షాపుల సరఫరా వివరాల కోసం మాకు మెసేజ్ చేయండి.</p>
+  </div>
 </section>
 
 <section id="telugu" lang="te">
@@ -361,6 +434,452 @@ footer .small{font-size:13px;color:#e8d7c2}
   <p class="footer-tag">Pure Tradition · Made Easy for Every Home</p>
   <p class="small">Navagraha Homam Samidha Guide · Telugu | English | Hindi</p>
 </footer>
+
+<a class="floating-whatsapp" href="https://wa.me/919398895732?text=Namaskaram%2C%20VIJAYNAGA%20Navagraha%20Homam%20Samidhalu%20gurించి%20vivaralu%20teliyజేయండి." target="_blank" rel="noopener" aria-label="WhatsApp ద్వారా సంప్రదించండి">☘</a>
+
 </body>
   </html>
+
+                                                                                            <!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="VIJAYNAGA - Navagraha Homam Samidhalu, traditional pooja samagri and homam guide in Telugu, English and Hindi.">
+<meta name="theme-color" content="#54151d">
+<title>VIJAYNAGA | Navagraha Homam Samidhalu</title>
+<style>
+:root{
+  --maroon:#54151d;
+  --maroon2:#76242b;
+  --gold:#c99b43;
+  --gold-light:#f2dfb6;
+  --cream:#fff9ed;
+  --paper:#fffdf8;
+  --ink:#30251f;
+  --muted:#75685d;
+  --line:#ead9b8;
+  --shadow:0 14px 38px rgba(63,28,18,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  color:var(--ink);
+  background:linear-gradient(180deg,#f7f0e4 0%,#fbf7ef 55%,#f4ecdf 100%);
+  font-family:"Noto Sans Telugu","Noto Sans Devanagari",system-ui,sans-serif;
+  line-height:1.8;
+}
+a{color:inherit}
+.site-header{
+  position:relative;
+  overflow:hidden;
+  text-align:center;
+  color:#fff;
+  padding:28px 18px 34px;
+  background:
+    radial-gradient(circle at 50% -30%,rgba(230,190,111,.24),transparent 55%),
+    linear-gradient(135deg,#3f1017 0%,#681d25 55%,#842c2e 100%);
+  border-bottom:5px solid var(--gold);
+}
+.site-header:after{
+  content:"";
+  position:absolute;
+  left:50%;bottom:-42px;
+  width:260px;height:80px;
+  transform:translateX(-50%);
+  border:1px solid rgba(242,223,182,.25);
+  border-radius:50%;
+  pointer-events:none;
+}
+.logo{
+  display:block;
+  width:min(170px,42vw);
+  max-height:105px;
+  object-fit:contain;
+  margin:0 auto 8px;
+  filter:drop-shadow(0 5px 12px rgba(0,0,0,.2));
+}
+.brand-name{
+  margin:0;
+  color:#f5dfb0;
+  font-size:clamp(29px,7vw,46px);
+  line-height:1.2;
+  font-weight:850;
+  letter-spacing:3px;
+}
+.tagline{
+  margin:8px auto 0;
+  color:#f4dfb9;
+  font-size:clamp(12px,2.8vw,15px);
+  letter-spacing:1.3px;
+  font-weight:650;
+}
+.header-subtitle{
+  margin:14px 0 0;
+  color:#fff;
+  font-size:clamp(15px,3.6vw,20px);
+}
+main{width:min(100% - 28px,980px);margin:0 auto 36px}
+.langnav{
+  display:flex;gap:10px;justify-content:center;flex-wrap:wrap;
+  margin:20px auto 22px;
+}
+.langnav a{
+  background:var(--paper);
+  border:1px solid var(--line);
+  color:var(--maroon);
+  padding:8px 20px;
+  border-radius:999px;
+  text-decoration:none;
+  font-weight:750;
+  box-shadow:0 4px 12px rgba(63,28,18,.05);
+  transition:transform .2s,background .2s;
+}
+.langnav a:hover{transform:translateY(-2px);background:#fff2d8}
+.video-card{
+  overflow:hidden;
+  margin:0 0 26px;
+  padding:clamp(16px,3.5vw,28px);
+  border:1px solid #e6d2a9;
+  border-radius:22px;
+  background:linear-gradient(145deg,#fffdf7,#fff4dc);
+  box-shadow:var(--shadow);
+  text-align:center;
+}
+.eyebrow{
+  display:inline-block;
+  margin:0 0 8px;
+  color:#946b28;
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:2px;
+  text-transform:uppercase;
+}
+.video-card h1{
+  margin:0 0 6px;
+  color:var(--maroon);
+  font-size:clamp(22px,4.5vw,32px);
+  line-height:1.45;
+}
+.video-card .lead{margin:0 auto 17px;color:var(--muted);max-width:650px}
+.video-frame{
+  width:100%;
+  max-width:820px;
+  margin:0 auto;
+  overflow:hidden;
+  aspect-ratio:16/9;
+  border:3px solid var(--gold);
+  border-radius:16px;
+  background:#1b1010;
+  box-shadow:0 10px 24px rgba(49,20,18,.18);
+}
+.video-frame iframe{display:block;width:100%;height:100%;min-height:220px;border:0}
+.video-note{margin:12px 0 0;color:var(--muted);font-size:13px}
+.guide-section{
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:20px;
+  padding:clamp(18px,3.5vw,30px);
+  margin:22px 0;
+  box-shadow:var(--shadow);
+  scroll-margin-top:18px;
+}
+h1,h2,h3{color:var(--maroon);line-height:1.45}
+.guide-section h1{font-size:clamp(22px,4vw,28px);margin:0 0 10px}
+.guide-section h2{
+  font-size:clamp(19px,3.5vw,23px);
+  border-bottom:1px solid var(--line);
+  padding-bottom:8px;
+  margin:24px 0 10px;
+}
+.guide-section h3{font-size:18px;margin:16px 0 4px}
+p{margin:8px 0}
+.intro{font-size:17px}
+.quote{
+  background:#fbf1dc;
+  border-left:4px solid var(--gold);
+  padding:14px 17px;
+  border-radius:10px;
+  margin:14px 0;
+  font-style:italic;
+}
+.shloka{
+  text-align:center;
+  font-weight:750;
+  color:#572026;
+  background:#fbf1dc;
+  padding:17px;
+  border:1px solid #f0dfbd;
+  border-radius:12px;
+  line-height:2;
+}
+.note{font-size:14px;color:var(--muted)}
+.safety{border-left:4px solid #b65a35;padding-left:16px}
+ul,ol{padding-left:25px;margin:9px 0}
+li{padding:3px 0}
+footer{
+  text-align:center;
+  padding:30px 16px 36px;
+  color:#fff;
+  background:linear-gradient(135deg,#3f1017,#681d25);
+  border-top:4px solid var(--gold);
+}
+footer strong{display:block;color:#f2d99f;font-size:24px;letter-spacing:2px}
+footer .footer-tag{color:#f8e8c9;font-weight:650}
+footer .small{font-size:13px;color:#e8d7c2}
+@media(min-width:760px){
+  .site-header{padding:34px 24px 40px}
+  .video-card{padding:30px}
+}
+@media(max-width:600px){
+  main{width:calc(100% - 20px)}
+  .guide-section{padding:18px 16px}
+  .video-frame{border-radius:12px}
+  .video-frame iframe{min-height:210px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media print{
+  body{background:#fff}
+  .video-card{display:none}
+  .guide-section{box-shadow:none;break-inside:avoid}
+  .langnav{display:none}
+}
+
+/* Product showcase and WhatsApp ordering */
+.product-showcase{
+  margin:24px 0;
+  padding:clamp(18px,3.5vw,28px);
+  background:linear-gradient(145deg,#fffdf7,#fff4dc);
+  border:1px solid #e6d2a9;
+  border-radius:22px;
+  box-shadow:var(--shadow);
+}
+.product-showcase h2{margin:0 0 6px;text-align:center;color:var(--maroon)}
+.product-showcase .section-lead{text-align:center;color:var(--muted);margin:0 auto 18px;max-width:650px}
+.product-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.product-tile{
+  min-height:150px;padding:18px 12px;border:1px dashed #c99b43;border-radius:15px;
+  background:#fffaf0;text-align:center;display:flex;flex-direction:column;
+  align-items:center;justify-content:center
+}
+.product-symbol{font-size:34px;line-height:1.3}
+.product-tile strong{color:var(--maroon);margin-top:8px}
+.product-tile span{font-size:13px;color:var(--muted)}
+.order-area{text-align:center;margin-top:20px}
+.whatsapp-order{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  padding:13px 24px;border-radius:999px;background:#168b50;color:#fff;
+  text-decoration:none;font-weight:800;box-shadow:0 7px 18px rgba(22,139,80,.22);
+  transition:transform .2s,box-shadow .2s
+}
+.whatsapp-order:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(22,139,80,.28)}
+.order-note{font-size:13px;color:var(--muted);margin:10px 0 0}
+.floating-whatsapp{
+  position:fixed;right:16px;bottom:16px;z-index:50;
+  width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  background:#168b50;color:#fff;text-decoration:none;font-size:27px;
+  box-shadow:0 5px 18px rgba(0,0,0,.25);border:2px solid #fff
+}
+@media(max-width:600px){
+  .product-grid{grid-template-columns:1fr}
+  .product-tile{min-height:115px}
+  .floating-whatsapp{right:12px;bottom:12px;width:54px;height:54px}
+}
+@media print{.floating-whatsapp,.order-area{display:none}}
+
+</style>
+</head>
+<body>
+<header class="site-header">
+  <img class="logo" src="vijaynaga-logo.png" alt="VIJAYNAGA logo" onerror="this.style.display='none'">
+  <p class="brand-name">VIJAYNAGA</p>
+  <p class="tagline">PURE TRADITION · MADE EASY FOR EVERY HOME</p>
+  <p class="header-subtitle">నవగ్రహ హోమ సమిధలు | Navagraha Homam Samidha</p>
+</header>
+
+<main>
+<nav class="langnav" aria-label="Choose language">
+  <a href="#telugu">తెలుగు</a><a href="#english">English</a><a href="#hindi">हिन्दी</a>
+</nav>
+
+<section class="video-card" id="homam-video">
+  <p class="eyebrow">VIJAYNAGA • HOMAM EXPERIENCE</p>
+  <h1>🔥 విజయ్ నాగ – నవగ్రహ హోమ సమిధలు</h1>
+  <p class="lead">నవగ్రహ హోమ సమిధల విశిష్టతను వీడియో ద్వారా తెలుసుకోండి.</p>
+  <div class="video-frame">
+    <iframe
+      src="https://drive.google.com/file/d/1nS2g0ay2XvQQDBzVmtN3t7DchAtJ7jGj/preview"
+      title="VIJAYNAGA Navagraha Homam Samidha video"
+      loading="lazy"
+      allow="autoplay; fullscreen"
+      allowfullscreen>
+    </iframe>
+  </div>
+  <p class="video-note">వీడియో ప్లే చేయడానికి మధ్యలో ఉన్న Play గుర్తును నొక్కండి.</p>
+</section>
+
+
+<section class="product-showcase" id="our-products">
+  <p class="eyebrow" style="display:block;text-align:center">OUR PRODUCT</p>
+  <h2>విజయ్ నాగ – నవగ్రహ హోమ సమిధలు</h2>
+  <p class="section-lead">పూజా వినియోగానికి రూపొందించిన విజయ్ నాగ నవగ్రహ హోమ సమిధల వివరాలు తెలుసుకోవడానికి WhatsApp ద్వారా సంప్రదించండి.</p>
+  <div class="product-grid">
+    <div class="product-tile">
+      <div class="product-symbol" aria-hidden="true">🔥</div>
+      <strong>నవగ్రహ సమిధలు</strong>
+      <span>Navagraha Samidhalu</span>
+    </div>
+    <div class="product-tile">
+      <div class="product-symbol" aria-hidden="true">🌿</div>
+      <strong>సహజ సమిధలు</strong>
+      <span>Traditional Homam Use</span>
+    </div>
+    <div class="product-tile">
+      <div class="product-symbol" aria-hidden="true">📦</div>
+      <strong>ప్యాక్ చేసిన ఉత్పత్తి</strong>
+      <span>Product &amp; order enquiries</span>
+    </div>
+  </div>
+  <div class="order-area">
+    <a class="whatsapp-order" href="https://wa.me/919398895732?text=Namaskaram%2C%20VIJAYNAGA%20Navagraha%20Homam%20Samidhalu%20gurించి%20vivaralu%20teliyజేయండి." target="_blank" rel="noopener">
+      <span aria-hidden="true">☘</span> WhatsApp ద్వారా ఆర్డర్ చేయండి
+    </a>
+    <p class="order-note">ధరలు, లభ్యత మరియు షాపుల సరఫరా వివరాల కోసం మాకు మెసేజ్ చేయండి.</p>
+  </div>
+</section>
+
+<section id="telugu" lang="te">
+<h1>విజయ్ నాగ — హోమ సమిధల సులభ మార్గదర్శిని</h1>
+<p class="intro">మీ ఇంట్లో ప్రశాంతమైన, శుభప్రదమైన వాతావరణంలో హోమాన్ని సులభంగా నిర్వహించేందుకు ఈ మార్గదర్శిని సిద్ధం చేశాం. స్కాన్ చేసిన వెంటనే చదివి అర్థం చేసుకునేలా ముఖ్యమైన విషయాలను ఇక్కడ అందించాం.</p>
+<h2>ఎందుకు ప్రత్యేకంగా ఉపయోగపడుతుంది?</h2>
+<ul>
+<li>సహజంగా ఎండబెట్టిన సమిధలు హోమాగ్నిని నిలకడగా ఉంచడంలో సహాయపడతాయి.</li>
+<li>ఇంటి వద్ద కుటుంబ సభ్యులు సులభంగా అనుసరించగలిగేలా ఈ ప్రాథమిక మార్గదర్శిని రూపొందించబడింది.</li>
+</ul>
+<h2>సిద్ధం చేసుకోవాల్సినవి</h2>
+<ul>
+<li>విజయ్ నాగ సమిధలు (ఈ ప్యాకెట్‌లో ఉన్నవి).</li>
+<li>ఆవు నెయ్యి, కర్పూరం.</li>
+<li>హోమ కుండం లేదా సురక్షితమైన లోహపు/మట్టి పాత్ర.</li>
+<li>అక్షింతలు, పువ్వులు, అగ్గిపెట్టె లేదా వత్తి, విభూతి/కుంకుమ.</li>
+<li>మనసులో తలుచుకునే సంకల్పం, ప్రార్థన.</li>
+</ul>
+<h2>సంకల్పం &amp; ప్రార్థన</h2>
+<p>హోమం ప్రారంభించే ముందు లేదా చేసేటప్పుడు ప్రశాంతంగా ఈ ప్రార్థనను మనసులో తలుచుకోవచ్చు:</p>
+<div class="quote">“ఈ శుభ హోమం ద్వారా మా కుటుంబానికి ఆయురారోగ్యాలు, మనశ్శాంతి, ఐశ్వర్యం, సకల శుభాలు కలగాలని భగవంతుడిని మనసారా ప్రార్థిస్తున్నాను.”</div>
+<p>మీకు ప్రత్యేకమైన శుభకోరిక లేదా కృతజ్ఞతా భావం ఉంటే, దానిని కూడా ప్రశాంతంగా మనసులో తలుచుకోవచ్చు.</p>
+<h2>సులభమైన నవగ్రహ శ్లోకం</h2>
+<div class="shloka">బ్రహ్మా మురారిస్త్రిపురాంతకారీ భానుః శశీ భూమిసుతో బుధశ్చ।<br>గురుశ్చ శుక్రః శనిరాహుకేతవః సర్వే గ్రహాః శాంతికరా భవంతు॥</div>
+<p><strong>సులభ భావం:</strong> సూర్యుడు, చంద్రుడు, కుజుడు, బుధుడు, గురుడు, శుక్రుడు, శని, రాహువు, కేతువు — ఈ నవగ్రహాలన్నీ మాకు శాంతి, శుభం కలిగించుగాక.</p>
+<h2>హోమం చేసే సులభమైన పద్ధతి</h2>
+<ol>
+<li><strong>కుండం సిద్ధం చేయండి:</strong> హోమ కుండాన్ని శుభ్రం చేసి, అడుగున కొద్దిగా ఇసుక లేదా బూడిద పరచండి.</li>
+<li><strong>అగ్ని వెలిగించండి:</strong> మధ్యలో కర్పూరం లేదా వత్తి ఉంచి, తగిన జాగ్రత్తలతో అగ్నిని వెలిగించండి.</li>
+<li><strong>సమిధలు సమర్పించండి:</strong> సమిధకు కొద్దిగా నెయ్యి రాసి, నవగ్రహ శ్లోకం లేదా “ఓం నవగ్రహేభ్యో నమః” / “ఓం అగ్నయే నమః” అని జపిస్తూ నెమ్మదిగా అగ్నిలో ఉంచండి.</li>
+<li><strong>నెయ్యి సమర్పించండి:</strong> అగ్ని స్థిరంగా ఉన్నప్పుడు చిన్న చెంచాతో కొద్దికొద్దిగా నెయ్యి సమర్పించండి.</li>
+<li><strong>ప్రార్థనతో ముగించండి:</strong> కుటుంబ క్షేమం కోసం ప్రార్థించి, నమస్కరించండి.</li>
+</ol>
+<h2>ముఖ్యమైన భద్రతా జాగ్రత్తలు</h2>
+<ul class="safety">
+<li>గాలి ప్రసరణ ఉన్న సురక్షిత ప్రదేశంలో మాత్రమే హోమం చేయండి. కర్టెన్లు, కాగితాలు, ప్లాస్టిక్ వంటి మండే వస్తువులకు దూరంగా ఉంచండి.</li>
+<li>పిల్లలు, వృద్ధులు మరియు పెంపుడు జంతువులను అగ్నికి దూరంగా ఉంచండి.</li>
+<li>నెయ్యిని మితంగా సమర్పించండి. మంట ఒక్కసారిగా ఎగసిపడకుండా జాగ్రత్త వహించండి.</li>
+<li>అగ్నిని ఎప్పుడూ గమనిస్తూ ఉండండి. హోమం పూర్తయ్యాక మంట పూర్తిగా ఆరిపోయి, కుండం చల్లారిన తర్వాతే బూడిదను తొలగించండి.</li>
+</ul>
+<p class="note">గమనిక: ఇది ఇంటి వద్ద అనుసరించడానికి రూపొందించిన సాధారణ సమాచారం మాత్రమే. సంప్రదాయం, కుటుంబ ఆచారం లేదా ప్రత్యేక హోమ విధానం ప్రకారం పూజారి/వేద పండితుల సూచనలు పాటించండి.</p>
+</section>
+
+<section id="english" lang="en">
+<h1>VijayNaga — Easy Guide to Homam Samidha</h1>
+<p class="intro">This simple guide is designed to help you understand the basic steps for conducting a peaceful homam at home. The key information is arranged for easy reading after scanning the QR code.</p>
+<h2>Why Is It Useful?</h2>
+<ul>
+<li>Naturally dried samidha sticks can help maintain a steady homam fire.</li>
+<li>This basic guide is arranged for families who wish to follow simple steps at home.</li>
+</ul>
+<h2>What to Keep Ready</h2>
+<ul>
+<li>VijayNaga Samidha (from this packet).</li><li>Cow ghee and camphor.</li>
+<li>A homam kundam or a safe metal/clay fire vessel.</li>
+<li>Akshata, flowers, a matchbox or wick, vibhuti/kumkum.</li>
+<li>A sincere intention and prayer.</li>
+</ul>
+<h2>Intention &amp; Prayer</h2>
+<p>Before or during the homam, you may calmly hold this prayer in your heart:</p>
+<div class="quote">“Through this sacred homam, I sincerely pray for good health, inner peace, prosperity, and auspiciousness for my family.”</div>
+<p>You may also remember a personal wish or a feeling of gratitude.</p>
+<h2>Short Navagraha Shloka</h2>
+<div class="shloka">Brahma Muraris Tripurantakari Bhanuh Shashi Bhumisuto Budhashcha |<br>Gurushcha Shukrah Shani Rahu Ketavah Sarve Grahaah Shantikaraa Bhavantu ||</div>
+<p><strong>Simple meaning:</strong> May the nine grahas — Surya, Chandra, Mangala, Budha, Guru, Shukra, Shani, Rahu and Ketu — bring peace and auspiciousness.</p>
+<h2>Simple Homam Steps</h2>
+<ol>
+<li><strong>Prepare the kundam:</strong> Clean the vessel and place a small layer of sand or ash at the base.</li>
+<li><strong>Light the fire:</strong> Place camphor or a wick in the centre and light it carefully.</li>
+<li><strong>Offer samidha:</strong> Apply a little ghee to a stick and gently place it in the fire while chanting the Navagraha shloka or “Om Navagrahebhyo Namah” / “Om Agnaye Namah”.</li>
+<li><strong>Offer ghee:</strong> Once the fire is steady, offer small amounts of ghee using a small spoon.</li>
+<li><strong>Conclude with prayer:</strong> Pray for your family’s well-being and offer namaskaram.</li>
+</ol>
+<h2>Important Safety Precautions</h2>
+<ul class="safety">
+<li>Use a safe, well-ventilated location, away from curtains, paper, plastic and other flammable materials.</li>
+<li>Keep children, older adults and pets at a safe distance from the fire.</li>
+<li>Use ghee sparingly to prevent sudden flare-ups.</li>
+<li>Never leave the fire unattended. After the homam, ensure the fire is completely extinguished and the vessel is cool before removing the ash.</li>
+</ul>
+<p class="note">Note: This is general guidance for home use. For a specific ritual or family tradition, follow the instructions of your priest or Vedic scholar.</p>
+</section>
+
+<section id="hindi" lang="hi">
+<h1>विजय नाग — हवन समिधा की सरल मार्गदर्शिका</h1>
+<p class="intro">घर पर शांत और शुभ वातावरण में हवन करने की मूल बातें समझने के लिए यह सरल मार्गदर्शिका तैयार की गई है। QR कोड स्कैन करने के बाद इसे आसानी से पढ़ा जा सकता है।</p>
+<h2>यह क्यों उपयोगी है?</h2>
+<ul>
+<li>प्राकृतिक रूप से सुखाई गई समिधाएँ हवन की अग्नि को स्थिर बनाए रखने में मदद कर सकती हैं।</li>
+<li>यह सरल मार्गदर्शिका परिवारों को घर पर बुनियादी चरण समझने में मदद करती है।</li>
+</ul>
+<h2>आवश्यक सामग्री</h2>
+<ul>
+<li>विजय नाग समिधा (इस पैकेट में दी गई)।</li><li>गाय का घी और कपूर।</li>
+<li>हवन कुंड या सुरक्षित धातु/मिट्टी का पात्र।</li>
+<li>अक्षत, फूल, माचिस या बत्ती, विभूति/कुमकुम।</li>
+<li>मन में रखने योग्य संकल्प और प्रार्थना।</li>
+</ul>
+<h2>संकल्प और प्रार्थना</h2>
+<p>हवन शुरू करने से पहले या हवन के दौरान मन में शांत भाव से यह प्रार्थना कर सकते हैं:</p>
+<div class="quote">“इस शुभ हवन के माध्यम से मैं अपने परिवार के उत्तम स्वास्थ्य, मानसिक शांति, समृद्धि और मंगल के लिए ईश्वर से हृदयपूर्वक प्रार्थना करता/करती हूँ।”</div>
+<p>आप अपनी किसी विशेष शुभकामना या कृतज्ञता के भाव को भी मन में रख सकते हैं।</p>
+<h2>सरल नवग्रह श्लोक</h2>
+<div class="shloka">ब्रह्मा मुरारिस्त्रिपुरान्तकारी भानुः शशी भूमिसुतो बुधश्च।<br>गुरुश्च शुक्रः शनिराहुकेतवः सर्वे ग्रहाः शान्तिकरा भवन्तु॥</div>
+<p><strong>सरल अर्थ:</strong> सूर्य, चंद्र, मंगल, बुध, गुरु, शुक्र, शनि, राहु और केतु — ये सभी नवग्रह हमें शांति और शुभता प्रदान करें।</p>
+<h2>हवन की सरल विधि</h2>
+<ol>
+<li><strong>कुंड तैयार करें:</strong> हवन कुंड को साफ करें और नीचे थोड़ी रेत या राख की परत बिछाएँ।</li>
+<li><strong>अग्नि प्रज्वलित करें:</strong> बीच में कपूर या बत्ती रखकर सावधानी से अग्नि जलाएँ।</li>
+<li><strong>समिधा अर्पित करें:</strong> समिधा पर थोड़ा घी लगाकर नवग्रह श्लोक या “ॐ नवग्रहेभ्यो नमः” / “ॐ अग्नये नमः” बोलते हुए धीरे-धीरे अग्नि में रखें।</li>
+<li><strong>घी अर्पित करें:</strong> अग्नि स्थिर होने पर छोटे चम्मच से थोड़ा-थोड़ा घी अर्पित करें।</li>
+<li><strong>प्रार्थना के साथ समापन करें:</strong> परिवार के कल्याण की प्रार्थना करें और नमस्कार करें।</li>
+</ol>
+<h2>महत्वपूर्ण सुरक्षा सावधानियाँ</h2>
+<ul class="safety">
+<li>हवादार और सुरक्षित स्थान पर ही हवन करें। पर्दे, कागज, प्लास्टिक और अन्य ज्वलनशील वस्तुओं से दूर रहें।</li>
+<li>बच्चों, बुजुर्गों और पालतू जानवरों को अग्नि से सुरक्षित दूरी पर रखें।</li>
+<li>घी सीमित मात्रा में डालें, ताकि आग अचानक तेज न हो जाए।</li>
+<li>अग्नि को कभी अकेला न छोड़ें। हवन के बाद आग पूरी तरह बुझने और कुंड ठंडा होने पर ही राख हटाएँ।</li>
+</ul>
+<p class="note">ध्यान दें: यह घर पर उपयोग के लिए सामान्य जानकारी है। किसी विशेष पूजा-विधि या पारिवारिक परंपरा के लिए अपने पुरोहित या वेदज्ञ की सलाह मानें।</p>
+</section>
+</main>
+
+<footer>
+  <strong>VIJAYNAGA</strong>
+  <p class="footer-tag">Pure Tradition · Made Easy for Every Home</p>
+  <p class="small">Navagraha Homam Samidha Guide · Telugu | English | Hindi</p>
+</footer>
+
+<a class="floating-whatsapp" href="https://wa.me/919398895732?text=Namaskaram%2C%20VIJAYNAGA%20Navagraha%20Homam%20Samidhalu%20gurించి%20vivaralu%20teliyజేయండి." target="_blank" rel="noopener" aria-label="WhatsApp ద్వారా సంప్రదించండి">☘</a>
+
+</body>
+  </html>
+
   
