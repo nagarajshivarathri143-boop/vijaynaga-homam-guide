@@ -244,6 +244,7 @@ footer .small{font-size:13px;color:#e8d7c2}
   aspect-ratio:4/3;
   object-fit:contain;
   background:#f8f4ec;
+  min-height:180px;
 }
 .gallery-card figcaption{
   padding:10px 12px;
@@ -265,6 +266,16 @@ footer .small{font-size:13px;color:#e8d7c2}
   .gallery-grid{grid-template-columns:1fr}
   .gallery-card.wide{grid-column:auto}
 }
+
+
+.price-panel{
+  max-width:560px;margin:20px auto 4px;padding:17px 18px;
+  border:1px solid #c99b43;border-radius:16px;background:#fffaf0;
+  text-align:center;box-shadow:0 5px 16px rgba(63,28,18,.06)
+}
+.price-panel .price-label{margin:0;color:var(--muted);font-size:14px}
+.price-panel .price-value{margin:4px 0;color:var(--maroon);font-size:30px;font-weight:900}
+.price-panel .price-note{margin:5px 0 0;color:var(--muted);font-size:13px}
 
 </style>
 </head>
@@ -303,4 +314,153 @@ footer .small{font-size:13px;color:#e8d7c2}
   <h2>మా నవగ్రహ హోమ సమిధలు</h2>
   <p class="gallery-lead">విజయ్ నాగ నవగ్రహ హోమ సమిధల ప్యాకింగ్, సమిధల వివరాలు మరియు ఉత్పత్తి ఫోటోలు.</p>
   <div class="gallery-grid">
-<figure class="gallery-card"><img src="data:image/jpeg;base64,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
+<figure class="gallery-card"><img loading="lazy" decoding="async" src="samidha-pack.jpg" alt="విజయ్ నాగ నవగ్రహ హోమ సమిధలు – ప్రీమియం ప్యాక్" loading="lazy"><figcaption>విజయ్ నాగ నవగ్రహ హోమ సమిధలు – ప్రీమియం ప్యాక్</figcaption></figure>
+<figure class="gallery-card"><img loading="lazy" decoding="async" src="samidha-set.jpg" alt="నవగ్రహ సమిధల కలెక్షన్" loading="lazy"><figcaption>నవగ్రహ సమిధల కలెక్షన్</figcaption></figure>
+<figure class="gallery-card"><img loading="lazy" decoding="async" src="nine-woods.jpg" alt="తొమ్మిది గ్రహాలకు సంబంధించిన సమిధలు" loading="lazy"><figcaption>తొమ్మిది గ్రహాలకు సంబంధించిన సమిధలు</figcaption></figure>
+<figure class="gallery-card wide"><img loading="lazy" decoding="async" src="nine-woods-guide.jpg" alt="నవగ్రహ హోమ సమిధల వివరాలు – 9 Sacred Woods" loading="lazy"><figcaption>నవగ్రహ హోమ సమిధల వివరాలు – 9 Sacred Woods</figcaption></figure>
+<figure class="gallery-card"><img loading="lazy" decoding="async" src="packaging-photos.jpg" alt="ప్యాకింగ్ మరియు ఉత్పత్తి ఫోటోలు" loading="lazy"><figcaption>ప్యాకింగ్ మరియు ఉత్పత్తి ఫోటోలు</figcaption></figure>
+  </div>
+
+  <div class="price-panel">
+    <p class="price-label">ప్రత్యేక ఆఫర్ — డెలివరీ ఛార్జీలతో కలిపి</p>
+    <p class="price-value">₹205</p>
+    <p class="price-note"><span style="text-decoration:line-through">MRP ₹250</span> · డెలివరీతో కలిపిన ధర. ఆర్డర్ చేసే ముందు మీ ప్రాంతానికి డెలివరీ అందుబాటును WhatsAppలో నిర్ధారించుకోండి.</p>
+  </div>
+
+  <div class="gallery-order">
+    <a class="whatsapp-order" href="https://wa.me/919398895732?text=Namaskaram%2C%20VIJAYNAGA%20Navagraha%20Homam%20Samidhalu%20gurించి%20vivaralu%20teliyజేయండి." target="_blank" rel="noopener">☘ ₹205కు WhatsApp ద్వారా ఆర్డర్ చేయండి</a>
+    <p>ధరలు, లభ్యత మరియు షాపుల సరఫరా వివరాల కోసం WhatsAppలో సంప్రదించండి.</p>
+  </div>
+</section>
+
+<section id="telugu" lang="te">
+<h1>విజయ్ నాగ — హోమ సమిధల సులభ మార్గదర్శిని</h1>
+<p class="intro">మీ ఇంట్లో ప్రశాంతమైన, శుభప్రదమైన వాతావరణంలో హోమాన్ని సులభంగా నిర్వహించేందుకు ఈ మార్గదర్శిని సిద్ధం చేశాం. స్కాన్ చేసిన వెంటనే చదివి అర్థం చేసుకునేలా ముఖ్యమైన విషయాలను ఇక్కడ అందించాం.</p>
+<h2>ఎందుకు ప్రత్యేకంగా ఉపయోగపడుతుంది?</h2>
+<ul>
+<li>సహజంగా ఎండబెట్టిన సమిధలు హోమాగ్నిని నిలకడగా ఉంచడంలో సహాయపడతాయి.</li>
+<li>ఇంటి వద్ద కుటుంబ సభ్యులు సులభంగా అనుసరించగలిగేలా ఈ ప్రాథమిక మార్గదర్శిని రూపొందించబడింది.</li>
+</ul>
+<h2>సిద్ధం చేసుకోవాల్సినవి</h2>
+<ul>
+<li>విజయ్ నాగ సమిధలు (ఈ ప్యాకెట్‌లో ఉన్నవి).</li>
+<li>ఆవు నెయ్యి, కర్పూరం.</li>
+<li>హోమ కుండం లేదా సురక్షితమైన లోహపు/మట్టి పాత్ర.</li>
+<li>అక్షింతలు, పువ్వులు, అగ్గిపెట్టె లేదా వత్తి, విభూతి/కుంకుమ.</li>
+<li>మనసులో తలుచుకునే సంకల్పం, ప్రార్థన.</li>
+</ul>
+<h2>సంకల్పం &amp; ప్రార్థన</h2>
+<p>హోమం ప్రారంభించే ముందు లేదా చేసేటప్పుడు ప్రశాంతంగా ఈ ప్రార్థనను మనసులో తలుచుకోవచ్చు:</p>
+<div class="quote">“ఈ శుభ హోమం ద్వారా మా కుటుంబానికి ఆయురారోగ్యాలు, మనశ్శాంతి, ఐశ్వర్యం, సకల శుభాలు కలగాలని భగవంతుడిని మనసారా ప్రార్థిస్తున్నాను.”</div>
+<p>మీకు ప్రత్యేకమైన శుభకోరిక లేదా కృతజ్ఞతా భావం ఉంటే, దానిని కూడా ప్రశాంతంగా మనసులో తలుచుకోవచ్చు.</p>
+<h2>సులభమైన నవగ్రహ శ్లోకం</h2>
+<div class="shloka">బ్రహ్మా మురారిస్త్రిపురాంతకారీ భానుః శశీ భూమిసుతో బుధశ్చ।<br>గురుశ్చ శుక్రః శనిరాహుకేతవః సర్వే గ్రహాః శాంతికరా భవంతు॥</div>
+<p><strong>సులభ భావం:</strong> సూర్యుడు, చంద్రుడు, కుజుడు, బుధుడు, గురుడు, శుక్రుడు, శని, రాహువు, కేతువు — ఈ నవగ్రహాలన్నీ మాకు శాంతి, శుభం కలిగించుగాక.</p>
+<h2>హోమం చేసే సులభమైన పద్ధతి</h2>
+<ol>
+<li><strong>కుండం సిద్ధం చేయండి:</strong> హోమ కుండాన్ని శుభ్రం చేసి, అడుగున కొద్దిగా ఇసుక లేదా బూడిద పరచండి.</li>
+<li><strong>అగ్ని వెలిగించండి:</strong> మధ్యలో కర్పూరం లేదా వత్తి ఉంచి, తగిన జాగ్రత్తలతో అగ్నిని వెలిగించండి.</li>
+<li><strong>సమిధలు సమర్పించండి:</strong> సమిధకు కొద్దిగా నెయ్యి రాసి, నవగ్రహ శ్లోకం లేదా “ఓం నవగ్రహేభ్యో నమః” / “ఓం అగ్నయే నమః” అని జపిస్తూ నెమ్మదిగా అగ్నిలో ఉంచండి.</li>
+<li><strong>నెయ్యి సమర్పించండి:</strong> అగ్ని స్థిరంగా ఉన్నప్పుడు చిన్న చెంచాతో కొద్దికొద్దిగా నెయ్యి సమర్పించండి.</li>
+<li><strong>ప్రార్థనతో ముగించండి:</strong> కుటుంబ క్షేమం కోసం ప్రార్థించి, నమస్కరించండి.</li>
+</ol>
+<h2>ముఖ్యమైన భద్రతా జాగ్రత్తలు</h2>
+<ul class="safety">
+<li>గాలి ప్రసరణ ఉన్న సురక్షిత ప్రదేశంలో మాత్రమే హోమం చేయండి. కర్టెన్లు, కాగితాలు, ప్లాస్టిక్ వంటి మండే వస్తువులకు దూరంగా ఉంచండి.</li>
+<li>పిల్లలు, వృద్ధులు మరియు పెంపుడు జంతువులను అగ్నికి దూరంగా ఉంచండి.</li>
+<li>నెయ్యిని మితంగా సమర్పించండి. మంట ఒక్కసారిగా ఎగసిపడకుండా జాగ్రత్త వహించండి.</li>
+<li>అగ్నిని ఎప్పుడూ గమనిస్తూ ఉండండి. హోమం పూర్తయ్యాక మంట పూర్తిగా ఆరిపోయి, కుండం చల్లారిన తర్వాతే బూడిదను తొలగించండి.</li>
+</ul>
+<p class="note">గమనిక: ఇది ఇంటి వద్ద అనుసరించడానికి రూపొందించిన సాధారణ సమాచారం మాత్రమే. సంప్రదాయం, కుటుంబ ఆచారం లేదా ప్రత్యేక హోమ విధానం ప్రకారం పూజారి/వేద పండితుల సూచనలు పాటించండి.</p>
+</section>
+
+<section id="english" lang="en">
+<h1>VijayNaga — Easy Guide to Homam Samidha</h1>
+<p class="intro">This simple guide is designed to help you understand the basic steps for conducting a peaceful homam at home. The key information is arranged for easy reading after scanning the QR code.</p>
+<h2>Why Is It Useful?</h2>
+<ul>
+<li>Naturally dried samidha sticks can help maintain a steady homam fire.</li>
+<li>This basic guide is arranged for families who wish to follow simple steps at home.</li>
+</ul>
+<h2>What to Keep Ready</h2>
+<ul>
+<li>VijayNaga Samidha (from this packet).</li><li>Cow ghee and camphor.</li>
+<li>A homam kundam or a safe metal/clay fire vessel.</li>
+<li>Akshata, flowers, a matchbox or wick, vibhuti/kumkum.</li>
+<li>A sincere intention and prayer.</li>
+</ul>
+<h2>Intention &amp; Prayer</h2>
+<p>Before or during the homam, you may calmly hold this prayer in your heart:</p>
+<div class="quote">“Through this sacred homam, I sincerely pray for good health, inner peace, prosperity, and auspiciousness for my family.”</div>
+<p>You may also remember a personal wish or a feeling of gratitude.</p>
+<h2>Short Navagraha Shloka</h2>
+<div class="shloka">Brahma Muraris Tripurantakari Bhanuh Shashi Bhumisuto Budhashcha |<br>Gurushcha Shukrah Shani Rahu Ketavah Sarve Grahaah Shantikaraa Bhavantu ||</div>
+<p><strong>Simple meaning:</strong> May the nine grahas — Surya, Chandra, Mangala, Budha, Guru, Shukra, Shani, Rahu and Ketu — bring peace and auspiciousness.</p>
+<h2>Simple Homam Steps</h2>
+<ol>
+<li><strong>Prepare the kundam:</strong> Clean the vessel and place a small layer of sand or ash at the base.</li>
+<li><strong>Light the fire:</strong> Place camphor or a wick in the centre and light it carefully.</li>
+<li><strong>Offer samidha:</strong> Apply a little ghee to a stick and gently place it in the fire while chanting the Navagraha shloka or “Om Navagrahebhyo Namah” / “Om Agnaye Namah”.</li>
+<li><strong>Offer ghee:</strong> Once the fire is steady, offer small amounts of ghee using a small spoon.</li>
+<li><strong>Conclude with prayer:</strong> Pray for your family’s well-being and offer namaskaram.</li>
+</ol>
+<h2>Important Safety Precautions</h2>
+<ul class="safety">
+<li>Use a safe, well-ventilated location, away from curtains, paper, plastic and other flammable materials.</li>
+<li>Keep children, older adults and pets at a safe distance from the fire.</li>
+<li>Use ghee sparingly to prevent sudden flare-ups.</li>
+<li>Never leave the fire unattended. After the homam, ensure the fire is completely extinguished and the vessel is cool before removing the ash.</li>
+</ul>
+<p class="note">Note: This is general guidance for home use. For a specific ritual or family tradition, follow the instructions of your priest or Vedic scholar.</p>
+</section>
+
+<section id="hindi" lang="hi">
+<h1>विजय नाग — हवन समिधा की सरल मार्गदर्शिका</h1>
+<p class="intro">घर पर शांत और शुभ वातावरण में हवन करने की मूल बातें समझने के लिए यह सरल मार्गदर्शिका तैयार की गई है। QR कोड स्कैन करने के बाद इसे आसानी से पढ़ा जा सकता है।</p>
+<h2>यह क्यों उपयोगी है?</h2>
+<ul>
+<li>प्राकृतिक रूप से सुखाई गई समिधाएँ हवन की अग्नि को स्थिर बनाए रखने में मदद कर सकती हैं।</li>
+<li>यह सरल मार्गदर्शिका परिवारों को घर पर बुनियादी चरण समझने में मदद करती है।</li>
+</ul>
+<h2>आवश्यक सामग्री</h2>
+<ul>
+<li>विजय नाग समिधा (इस पैकेट में दी गई)।</li><li>गाय का घी और कपूर।</li>
+<li>हवन कुंड या सुरक्षित धातु/मिट्टी का पात्र।</li>
+<li>अक्षत, फूल, माचिस या बत्ती, विभूति/कुमकुम।</li>
+<li>मन में रखने योग्य संकल्प और प्रार्थना।</li>
+</ul>
+<h2>संकल्प और प्रार्थना</h2>
+<p>हवन शुरू करने से पहले या हवन के दौरान मन में शांत भाव से यह प्रार्थना कर सकते हैं:</p>
+<div class="quote">“इस शुभ हवन के माध्यम से मैं अपने परिवार के उत्तम स्वास्थ्य, मानसिक शांति, समृद्धि और मंगल के लिए ईश्वर से हृदयपूर्वक प्रार्थना करता/करती हूँ।”</div>
+<p>आप अपनी किसी विशेष शुभकामना या कृतज्ञता के भाव को भी मन में रख सकते हैं।</p>
+<h2>सरल नवग्रह श्लोक</h2>
+<div class="shloka">ब्रह्मा मुरारिस्त्रिपुरान्तकारी भानुः शशी भूमिसुतो बुधश्च।<br>गुरुश्च शुक्रः शनिराहुकेतवः सर्वे ग्रहाः शान्तिकरा भवन्तु॥</div>
+<p><strong>सरल अर्थ:</strong> सूर्य, चंद्र, मंगल, बुध, गुरु, शुक्र, शनि, राहु और केतु — ये सभी नवग्रह हमें शांति और शुभता प्रदान करें।</p>
+<h2>हवन की सरल विधि</h2>
+<ol>
+<li><strong>कुंड तैयार करें:</strong> हवन कुंड को साफ करें और नीचे थोड़ी रेत या राख की परत बिछाएँ।</li>
+<li><strong>अग्नि प्रज्वलित करें:</strong> बीच में कपूर या बत्ती रखकर सावधानी से अग्नि जलाएँ।</li>
+<li><strong>समिधा अर्पित करें:</strong> समिधा पर थोड़ा घी लगाकर नवग्रह श्लोक या “ॐ नवग्रहेभ्यो नमः” / “ॐ अग्नये नमः” बोलते हुए धीरे-धीरे अग्नि में रखें।</li>
+<li><strong>घी अर्पित करें:</strong> अग्नि स्थिर होने पर छोटे चम्मच से थोड़ा-थोड़ा घी अर्पित करें।</li>
+<li><strong>प्रार्थना के साथ समापन करें:</strong> परिवार के कल्याण की प्रार्थना करें और नमस्कार करें।</li>
+</ol>
+<h2>महत्वपूर्ण सुरक्षा सावधानियाँ</h2>
+<ul class="safety">
+<li>हवादार और सुरक्षित स्थान पर ही हवन करें। पर्दे, कागज, प्लास्टिक और अन्य ज्वलनशील वस्तुओं से दूर रहें।</li>
+<li>बच्चों, बुजुर्गों और पालतू जानवरों को अग्नि से सुरक्षित दूरी पर रखें।</li>
+<li>घी सीमित मात्रा में डालें, ताकि आग अचानक तेज न हो जाए।</li>
+<li>अग्नि को कभी अकेला न छोड़ें। हवन के बाद आग पूरी तरह बुझने और कुंड ठंडा होने पर ही राख हटाएँ।</li>
+</ul>
+<p class="note">ध्यान दें: यह घर पर उपयोग के लिए सामान्य जानकारी है। किसी विशेष पूजा-विधि या पारिवारिक परंपरा के लिए अपने पुरोहित या वेदज्ञ की सलाह मानें।</p>
+</section>
+</main>
+
+<footer>
+  <strong>VIJAYNAGA</strong>
+  <p class="footer-tag">Pure Tradition · Made Easy for Every Home</p>
+  <p class="small">Navagraha Homam Samidha Guide · Telugu | English | Hindi</p>
+</footer>
+</body>
+  </html>
+
+  
